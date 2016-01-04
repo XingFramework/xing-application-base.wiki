@@ -11,10 +11,10 @@ Based on that dictionary of required values extracted from the templates, we can
 The vision I have is of a clean, tight development cycle of templates, where the templating tool itself can guide next steps. i.e.: 
 
 ### Workflow 
-Copy a file and mark it up as a Mustache template. 
-Run a test templating command.
-The tool issues a warning that no assistant claims your template file.
-The tool demands a value for all the fields you just added.
-You tell the tool to create an assistant file at an appropriate path.
-The tool templates an assistant for your template, so that it's clear how build a basic assistant.
-Commit your code, distribute as a gem.
+* Copy a file and mark it up as a Mustache template. 
+* Run a test templating command.
+* The tool issues a warning that no assistant claims your template file.
+* The tool demands a value for all the fields you just added.
+* You tell the tool to create an assistant file at an appropriate path.
+* The tool templates an assistant for your template, so that it's clear how build a basic assistant.
+* Commit your code, distribute as a gem.
